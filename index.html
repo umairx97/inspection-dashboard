@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Harbourline marine and mechanical inspection workspace.">
+  <meta name="theme-color" content="#102b25">
+  <title>Harbourline | Inspection management</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="login" class="login">
+    <div class="login-content">
+      <div class="brand"><span class="brand-mark" data-icon="logo"></span><div>Harbourline<small>INSPECTION MANAGEMENT</small></div></div>
+      <form id="login-form" class="login-form">
+        <div class="eyebrow">OPERATIONS WORKSPACE</div>
+        <h1>Sign in to Harbourline</h1>
+        <p>Plan and track marine and mechanical inspections across Australia.</p>
+        <label>Email address<input type="email" name="email" autocomplete="username" placeholder="you@company.com" required></label>
+        <label>Password<input type="password" name="password" autocomplete="current-password" placeholder="Enter your password" required></label>
+        <p id="login-error" class="error" role="alert" hidden>Use the demo email and password below.</p>
+        <button class="primary" type="submit">Sign in</button>
+        <div class="demo-box"><div><strong>Demo account</strong><small>demo@harbourline.example · harbourline</small></div><button class="text-button" type="button" id="demo-login">Use demo</button></div>
+      </form>
+      <small class="login-foot">Harbourline Operations · Australia</small>
+    </div>
+    <div class="login-image"><div><span class="eyebrow">MARINE &amp; MECHANICAL</span><p>Inspection oversight<br>across land and sea.</p></div></div>
+  </div>
+
+  <div id="app" class="shell" hidden>
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark" data-icon="logo"></span><div>Harbourline<small>INSPECTION MANAGEMENT</small></div></div>
+      <div class="side-label">WORKSPACE</div>
+      <nav aria-label="Workspace">
+        <button data-page="overview"><span data-icon="grid"></span>Overview</button>
+        <button data-page="inspections"><span data-icon="clipboard"></span>Inspections</button>
+        <button data-page="schedule"><span data-icon="calendar"></span>Schedule</button>
+        <button data-page="notifications"><span data-icon="bell"></span>Notifications <span class="nav-count" id="unread"></span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="workspace"><span data-icon="pin"></span><div>Australia operations<small>Demo workspace</small></div></div>
+        <button class="signout" id="signout"><span data-icon="logout"></span>Sign out</button>
+      </div>
+    </aside>
+    <div class="stage">
+      <header class="topbar">
+        <div class="breadcrumb"><span data-icon="grid"></span><span>Workspace</span><span class="crumb-divider">/</span><strong id="breadcrumb">Overview</strong></div>
+        <div class="top-actions"><button class="icon-button bell-button" data-page="notifications" aria-label="Notifications"><span data-icon="bell"></span><i id="bell-dot" hidden></i></button><div class="top-profile"><span class="avatar profile">AM</span><div><strong>Alex Morgan</strong><small>Operations lead</small></div></div></div>
+      </header>
+      <main id="main"></main>
+    </div>
+  </div>
+
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
